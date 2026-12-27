@@ -6,10 +6,11 @@ I want to know how people find things today, in search engines and in AI assista
 
 ### What I'm building
 
-| | | |
-|---|---|---|
-| **[MCP Library](https://www.mcplibrary.io/)** | MCP servers, clients and skills worth installing, each one checked before it goes on the shelf | Opening soon |
-| **[SaaS Library](https://www.saaslibrary.io/)** | SaaS products worth using, all on one shelf | Opening soon |
+**[MCP Library](https://www.mcplibrary.io/)**, opening soon<br>
+MCP servers, clients and skills worth installing. Each one is checked before it goes on the shelf.
+
+**[SaaS Library](https://www.saaslibrary.io/)**, opening soon<br>
+SaaS products worth using, all on one shelf.
 
 ### Say hello
 
