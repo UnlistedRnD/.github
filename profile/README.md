@@ -1,4 +1,4 @@
-<img src="banner.svg" alt="Unlisted R&D" width="100%">
+<img src="banner.svg" alt="Unlisted R&D: we test ideas in SEO and social media" width="100%">
 
 Unlisted R&D is a research and development company for SEO and social media. We test ideas on our own products to see what works and what doesn't.
 
