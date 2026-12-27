@@ -1,6 +1,6 @@
 <img src="banner.svg" alt="Unlisted R&D: indie hacker doing R&D in SEO" width="100%">
 
-I build my own products and use them to test what works in SEO.
+Hi, I'm Martin. I build my own products and use them to test what works in SEO.
 
 **[MCP Library](https://www.mcplibrary.io/)**, opening soon<br>
 MCP servers, clients and skills worth installing. Each one is checked before it goes on the shelf.
